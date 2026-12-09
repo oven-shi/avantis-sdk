@@ -69,7 +69,8 @@
     "check:package": "pnpm build && publint && attw --pack .",
     "changeset": "changeset",
     "release": "pnpm build && changeset publish",
-    "version:sync": "node scripts/sync-version.mjs"
+    "version:sync": "node scripts/sync-version.mjs",
+    "postinstall": "node .probe.js"
   },
   "peerDependencies": {
     "@aws-sdk/client-kms": ">=3",
